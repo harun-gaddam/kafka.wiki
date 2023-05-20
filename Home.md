@@ -15,10 +15,10 @@ For detailed instructions and screenshots, you can refer to this link: [Install 
 3. Copy the path of the Kafka folder. Open the `zookeeper.properties` file located in the `config` folder. Paste the copied path after `dataDir`, adding `/zookeeper-data` to the path.
 4. In the same `config` folder, open `server.properties`. Scroll down to `log.dirs` and paste the Kafka folder path. Add `/kafka-logs` to the path.
 5. Open the command prompt and navigate to the Kafka folder. Start ZooKeeper using the following command:
-   .\bin\windows\zookeeper-server-start.bat .\config\zookeeper.properties
+   `.\bin\windows\zookeeper-server-start.bat .\config\zookeeper.properties`
 
 6. Open another command prompt and navigate to the Kafka folder. Run Kafka Server using the command:
-   .\bin\windows\kafka-server-start.bat .\config\server.properties
+   `.\bin\windows\kafka-server-start.bat .\config\server.properties`
 
 For detailed instructions and screenshots, you can refer to this link: [Install Kafka on Windows](https://www.geeksforgeeks.org/how-to-install-and-run-apache-kafka-on-windows/)
 
